@@ -10,6 +10,8 @@ Features:
 - Uses letters and numbers
 - Menu loop until exit
 
+#Future work
+Working on the program so that it can provide the password in the range the user expects
 Language used:
 Python
 
